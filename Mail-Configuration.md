@@ -23,19 +23,19 @@ More details: https://javamail.java.net/nonav/docs/api/com/sun/mail/imap/package
 
 ### POP3:  
 Example Configuration:  
-<pre><code>mail.pop3.host:pop3.gmail.com'   
-'mail.pop3.port:993'  
-'mail.pop3.ssl.enable:true'</pre></code>
+<pre><code>mail.pop3.host:pop3.gmail.com   
+mail.pop3.port:993  
+mail.pop3.ssl.enable:true</pre></code>
 More details: https://javamail.java.net/nonav/docs/api/com/sun/mail/pop3/package-summary.html
 
 ## Transport configuration:  
 Example Configuration:
 <pre><code>
-'mail.smtp.host:smtp.gmail.com'  
-'mail.smtp.port:587'  
-'mail.smtp.auth:true'  
-'mail.smtp.starttls.enable:true'  
-'mail.smtp.tls:true'  
-'mail.smtp.ssl.checkserveridentity:true'  </pre></code>
+mail.smtp.host:smtp.gmail.com  
+mail.smtp.port:587  
+mail.smtp.auth:true  
+mail.smtp.starttls.enable:true  
+mail.smtp.tls:true  
+mail.smtp.ssl.checkserveridentity:true  </pre></code>
 More details: https://javamail.java.net/nonav/docs/api/com/sun/mail/smtp/package-summary.html
 
