@@ -2,7 +2,7 @@ The configuration of the object-service needs two config files: the general yaml
 
 The configuration file for the mail server is separated into three parts: A general configurations about the protocols to use, the configuration for receiving (via imap or pop3) and the configuration for sending mails (via smtp).
 
-## General configuration:
+## General configuration
 
 Example configuration: 
 <pre><code>mail.store.protocol:pop3    //or imap
@@ -10,23 +10,23 @@ mail.transport.protocol:smtp</pre></code>
 
 More details: https://javamail.java.net/nonav/docs/api/
 
-## Store configuration:  
+## Store configuration
 
-### IMAP:  
+### IMAP
 Example Configuration:  
 <pre><code>mail.imap.host:imap.gmail.com  
 mail.imap.port:993  
 mail.imap.ssl.enable:true  </pre></code>
 More details: https://javamail.java.net/nonav/docs/api/com/sun/mail/imap/package-summary.html
 
-### POP3:  
+### POP3
 Example Configuration:  
 <pre><code>mail.pop3.host:pop3.gmail.com   
 mail.pop3.port:993  
 mail.pop3.ssl.enable:true</pre></code>
 More details: https://javamail.java.net/nonav/docs/api/com/sun/mail/pop3/package-summary.html
 
-## Transport configuration:  
+## Transport configuration
 Example Configuration:
 <pre><code>
 mail.smtp.host:smtp.gmail.com  
