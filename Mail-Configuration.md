@@ -1,5 +1,3 @@
-#Mail Configuration
-
 The configuration of the object-service needs two config files: the general yaml-config and a special configuration file for the mail server. 
 
 The configuration file for the mail server is separated into three parts: A general configurations about the protocols to use, the configuration for receiving (via imap or pop3) and the configuration for sending mails (via smtp).
