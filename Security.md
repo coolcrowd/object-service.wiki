@@ -21,6 +21,9 @@ location / {
 }
 ```
 
+If you choose basic authentication, you have to enable it in the `control-ui` when building it.<br>
+See [`authentication`](https://github.com/coolcrowd/control-ui#configuration), which must then be `true`.
+
 ### SSH Tunnel
 
 Instead of making the port available to the outside, you can also log in using a SSH tunnel.
