@@ -32,4 +32,4 @@ Instead of making the port available to the outside, you can also log in using a
 ssh -f -L 3000:localhost:4567 -l username server.example.com -N
 ```
 
-Others can't log in, because the port isn't available outside, but you can, because you can login into the server and forward the port to your local machine. You can then use `localhost:4567` to login. Be aware, that anybody with access to your server can usually use port forwarding and thus access the `control-ui` then.
+Others can't log in, because the port isn't available outside, but you can, because you can login into the server and forward the port to your local machine. You can then use `localhost:3000` to login. Be aware, that anybody with access to your server can usually use port forwarding and thus access the `control-ui` then.
