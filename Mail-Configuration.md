@@ -1,6 +1,4 @@
-The configuration of the object-service needs two config files: the general yaml-config and a special configuration file for the mail server. 
-
-The configuration file for the mail server is separated into three parts: A general configurations about the protocols to use, the configuration for receiving (via imap or pop3) and the configuration for sending mails (via smtp).
+The configuration file for the mail server is separated into three parts: The configuration for the payment system (moneytransfer), when sending mails to crowdworkers, the configuration for the payment system (moneytransferReceiver) to fetch new giftcodes from a mailserver and parse them and the configuration for the notifications, the user creates in the Control-UI.
 
 ## General configuration
 
