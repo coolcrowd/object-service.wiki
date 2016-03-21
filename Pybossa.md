@@ -20,7 +20,7 @@ All your experiments for this platform will be published in the project.
 1. Open the user menu in the top right of the Pybossa platform site and click on `My Profile`.
 2. Search for the API key and copy it to clipboard.
 3. Paste it in the config file. You can find an example in the config.yml.sample file located in src/resource.
-4. The API url is the root address of the platform e.g. `pybossa.com/api`.
+4. The url is the root address of the platform e.g. `pybossa.com` without a trailing slash.
 5. The project id can be found in the `Settings` section, after selecting the project. 
 
 ### Start the Object-Service
