@@ -1,6 +1,6 @@
 ## Pybossa Platform
 
-You can install your own platform instance or use instances like crowdcrafting.org
+You can install your own platform instance or use instances like [crowdcrafting.org](http://crowdcrafting.org)
 
 ## Configure Pybossa to use it with CrowdControl
  
