@@ -11,7 +11,16 @@ This documentation won't cover all the details, but more the concepts and ideas 
 
 #### Experiment
 The experiment-table is the core of our project. Every Experiments has exactly one entry in the Experiment-Table and the primary key of the Experiment-Table is used to identify Experiments. While most of the entries are nullable, this is only valid for the draft state. In the published state all the entries except answer_type must be set.
-answer_type is a special column, when set the worker have to submit links pointing to a resource with the mime-type answer_type. When answer_type is null, it means the worker don't submit a link, but text.
+answer_type is a special column, when set the worker have to submit links pointing to a resource with the mime-type answer_type. When answer_type is null, it means the worker don't submit a link, but text. Also null can be:
+ * template
+ * template-data
+ * description_raw  
+
+the template-placeholders combined with the description raw (if set) generate the description. This is specified in the template package.
+For every associated Platform exists an entry in Experiments_Platform. Each platform has an mode and an status, the mode and the status are not supposed to be overridden, but appended where the last entry for each platform is the valid one. This makes it possible to reconstruct the history of an experiment in the os.
 [[images/db_experiment.png]]
 
+#### Answer/Rating
+Each Answer/Rating has to have an existing Reservations. These will be created in the Worker-Service and distributed to the worker-uis. After the end of one session they will normally get deleted, but they time out after 2 hours and get collected in the database-maintainer in the object-service.
+[[images/db_answer_rating.png]]
 
