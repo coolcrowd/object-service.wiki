@@ -2,7 +2,7 @@
 CrowdControl requires MySQL 5.7, a script which will initialise the schema `crowdcontrol` is located under `/src/main/resources/db.sql`.
 
 ### Overview
-The following EER-Diagram illustrates the grand design of the schema.
+The following EER-Diagram illustrates the design of the schema.
 ([link](images/db.png))
 [[images/db.png]]
 
