@@ -1,7 +1,7 @@
 We use [Google Protocol Buffers](https://developers.google.com/protocol-buffers/) to formalize our API.
 
 You can find the specification in its own repository:
-* [spec](https://github.com/coolcrowd/spec)
+* [coolcrowd/spec](https://github.com/coolcrowd/spec)
 
 In the `objectservice` directory are all files for the object-service API. You can find which route uses which protocol buffer specification [in our router](https://github.com/coolcrowd/object-service/blob/master/src/main/java/edu/kit/ipd/crowdcontrol/objectservice/rest/Router.java).
 
