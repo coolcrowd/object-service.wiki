@@ -19,12 +19,15 @@ The experiment-table is the core of our project. Every Experiments has exactly o
 
 the template-placeholders combined with the description raw (if set) generate the description. This is specified in the template package.
 For every associated Platform exists an entry in `Experiments_Platform`. Each platform has an mode and an status, the mode and the status are not supposed to be overridden, but appended where the last entry for each platform is the valid one. This makes it possible to reconstruct the history of an experiment in the os.
+([link](images/db_experiment.png))
 [[images/db_experiment.png]]
 
 #### Answer/Rating
-Each Answer/Rating has to have an existing Reservations. These will be created in the Worker-Service and distributed to the worker-uis. After the end of one session they will normally get deleted, but they time out after 2 hours and get collected in the database-maintainer in the object-service.
+Each Answer/Rating has to have an existing Reservations. These will be created in the Worker-Service and distributed to the worker-uis. After the end of one session they will normally get deleted, but they time out after 2 hours and get collected in the database-maintainer in the object-service. Bot answer and rating have the `quality` column, but the answer has an additional `quality_assured`. It will only be set when it is assured that the quality will stay above/below the `result_threshold`. It is used in the Worker-Service to not assign any more ratings to answers guaranteed to be of not desired quality.  
+([link](images/db_answer_rating.png))
 [[images/db_answer_rating.png]]
 
 #### Algorithms
 Each Algorithm has 3 Tables: The `Algorithm_<Type>` table where general information about the algorithm is stored. Then the `Algorithm_<Type>_Param`, specifying the needed parameters of the algorithm (theses are not optional) and finally the `Chosen_<Type>_Param` which holds the values for the parameters per experiment.
+([link](images/algorithms.png.png))
 [[images/algorithms.png]]
