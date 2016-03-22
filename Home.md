@@ -1,1 +1,2 @@
-Welcome to the object-service wiki!
+Welcome to the crowd-control wiki.
+[[images/logo.jpg]]
