@@ -18,9 +18,4 @@ CrowdControl won't show duplicates to workers in the rating view, furthermore du
 number of required answers of an experiment.  
 Additionally, duplicates are highlighted in control UI's answers presentation of an experiment.
 
-### Hashing
 
-The hash of a string answer is calculated via a simhash algorithm:  
-The answer string is split into ngrams of a certain size, all of which will be hashed using a SHA algorithm. The answer's hash is constructed out of the hashes of the ngrams.
-
-The hash of an image answer is based on the color averages of image segments compared to the image's overall color average.
