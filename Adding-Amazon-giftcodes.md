@@ -4,6 +4,6 @@ Adding new Amazon GiftCodes to the payment system in CrowdControl is very easy. 
 2. Select as many giftcodes as you want with a monetary value greater than 15 cents (EUR).
 3. Enter the `moneyReceiver` e-mail address as receiver of the giftcodes and `parsingPassword` as message. `parsingPassword` and `moneyReceiver` are the values from the config file of your running object-service.
 4. Proceed with your order and pay for the giftcodes
-5. The next time, CrowdControl will pay the workers, it will fetch the giftcodes from the mailbox.  
+5. The next time CrowdControl executes a payment transaction it will fetch the giftcodes from the mailbox.  
 
-Please note that adding giftcodes is just required for crowdworking platforms, which don't implement an own payment service (e.g. PyBossa or the local platform of CrowdControl).
+Please note that adding giftcodes is required for crowdworking platforms, which don't implement an own payment service (e.g. PyBossa or the local platform of CrowdControl).
