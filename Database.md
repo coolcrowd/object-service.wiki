@@ -3,6 +3,7 @@ CrowdControl requires MySQL 5.7, a script which will initialise the schema `crow
 
 ### Overview
 The following EER-Diagram illustrates the grand design of the schema.
+([link](images/db.png))
 [[images/db.png]]
 
 ### Details
